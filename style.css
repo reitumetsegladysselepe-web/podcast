@@ -1,0 +1,597 @@
+/* ==================== RESET & GLOBAL STYLES ==================== */
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@300;400;600;700;900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Barlow', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #1a1a2e;
+    background-color: #f9f9f9;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* ==================== TYPOGRAPHY ==================== */
+h1, h2, h3, h4 {
+    font-family: 'Bebas Neue', sans-serif;
+    letter-spacing: 1.5px;
+    font-weight: 400;
+    line-height: 1.1;
+    margin-bottom: 1rem;
+    color: #0d0d1a;
+}
+
+h1 { font-size: 3.5rem; }
+h2 {
+    font-size: 2.2rem;
+    margin: 1.5rem 0 1rem;
+    border-left: 5px solid #c0392b;
+    padding-left: 1rem;
+}
+h3 { font-size: 1.6rem; }
+
+p {
+    margin-bottom: 1rem;
+    color: #4a4a5a;
+    font-size: 1rem;
+}
+
+/* ==================== HEADER & NAVIGATION ==================== */
+.site-header {
+    background: linear-gradient(135deg, #0d0d1a 0%, #1a1a3e 100%);
+    color: white;
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.25);
+    border-bottom: 3px solid #c0392b;
+}
+
+.header-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.logo a {
+    color: white;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 2rem;
+    letter-spacing: 3px;
+    text-decoration: none;
+}
+
+.logo a span.sport-icon { color: #c0392b; }
+.logo a span.pol-icon   { color: #27ae60; }
+
+.tagline {
+    display: block;
+    font-size: 0.75rem;
+    opacity: 0.75;
+    font-weight: 400;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+.nav-links a {
+    color: #ccc;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    transition: color 0.3s ease;
+    padding: 0.5rem 0;
+    border-bottom: 2px solid transparent;
+}
+
+.nav-links a:hover {
+    color: #c0392b;
+    border-bottom-color: #c0392b;
+}
+
+/* ==================== BUTTONS ==================== */
+.btn-primary {
+    display: inline-block;
+    background: #c0392b;
+    color: white;
+    padding: 13px 30px;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: 700;
+    font-size: 0.9rem;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+    border: none;
+    cursor: pointer;
+    font-family: 'Barlow', sans-serif;
+}
+
+.btn-primary:hover {
+    background: #96281b;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(192,57,43,0.35);
+}
+
+.btn-secondary {
+    display: inline-block;
+    background: transparent;
+    color: #c0392b;
+    padding: 11px 26px;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: 700;
+    font-size: 0.85rem;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    border: 2px solid #c0392b;
+    transition: all 0.3s ease;
+    font-family: 'Barlow', sans-serif;
+}
+
+.btn-secondary:hover {
+    background: #c0392b;
+    color: white;
+}
+
+.center-btn {
+    text-align: center;
+    margin: 2rem 0;
+}
+
+/* ==================== HERO SECTION ==================== */
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.65)),
+                url('https://picsum.photos/id/111/1920/600');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 110px 0;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: repeating-linear-gradient(
+        90deg,
+        transparent,
+        transparent 60px,
+        rgba(192,57,43,0.05) 60px,
+        rgba(192,57,43,0.05) 61px
+    );
+}
+
+.hero-content h1 {
+    color: white;
+    font-size: 5rem;
+    letter-spacing: 5px;
+    text-shadow: 0 4px 20px rgba(0,0,0,0.5);
+}
+
+.hero-content h1 .accent { color: #c0392b; }
+
+.hero-content p {
+    color: rgba(255,255,255,0.85);
+    font-size: 1.15rem;
+    max-width: 600px;
+    margin: 0 auto 2rem;
+    font-weight: 300;
+}
+
+.hero-badges {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 2rem;
+}
+
+.badge {
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.25);
+    color: white;
+    padding: 6px 16px;
+    border-radius: 50px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.badge.red   { background: rgba(192,57,43,0.4); border-color: #c0392b; }
+.badge.green { background: rgba(39,174,96,0.35); border-color: #27ae60; }
+
+/* ==================== EPISODE CARDS ==================== */
+.featured-episode {
+    padding: 4rem 0;
+    background: #f4f4f8;
+}
+
+.episode-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0;
+    border-top: 5px solid #c0392b;
+}
+
+.episode-card .episode-media {
+    flex: 1;
+    min-width: 280px;
+}
+
+.episode-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.episode-info {
+    flex: 1;
+    padding: 2.5rem;
+}
+
+.episode-number {
+    display: inline-block;
+    background: #c0392b;
+    color: white;
+    padding: 5px 14px;
+    border-radius: 3px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+}
+
+.episode-tag {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 3px;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-left: 6px;
+}
+
+.tag-sports { background: #eaf4fb; color: #1a6896; }
+.tag-politics { background: #eafaf1; color: #1e8449; }
+
+/* ==================== AUDIO PLAYER ==================== */
+.audio-player-wrapper {
+    margin-top: 1.5rem;
+    background: #f4f4f8;
+    padding: 1rem 1.2rem;
+    border-radius: 8px;
+    border-left: 4px solid #c0392b;
+}
+
+.podcast-audio, .mini-audio {
+    width: 100%;
+    margin: 0.5rem 0;
+    outline: none;
+}
+
+.show-notes {
+    font-size: 0.88rem;
+    color: #666;
+    margin-top: 0.5rem;
+    font-style: italic;
+}
+
+/* ==================== EPISODE GRID ==================== */
+.episode-preview, .episodes-page {
+    padding: 3.5rem 0;
+}
+
+.episode-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin: 2rem 0;
+}
+
+.episode-item {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-bottom: 4px solid transparent;
+}
+
+.episode-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 28px rgba(0,0,0,0.14);
+    border-bottom-color: #c0392b;
+}
+
+.episode-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.episode-item-content {
+    padding: 1.4rem;
+}
+
+.episode-item-content h3 {
+    font-size: 1.2rem;
+    margin-bottom: 0.4rem;
+}
+
+/* ==================== HOSTS SECTION ==================== */
+.hosts-highlight, .hosts-page {
+    padding: 3.5rem 0;
+    background: #fff;
+}
+
+.hosts-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2.5rem;
+    margin: 2rem 0;
+}
+
+.host-card {
+    text-align: center;
+    background: white;
+    padding: 2.5rem 2rem;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+    transition: all 0.3s ease;
+    border: 1px solid #eee;
+    position: relative;
+    overflow: hidden;
+}
+
+.host-card::after {
+    content: '';
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, #c0392b, #27ae60);
+    transform: scaleX(0);
+    transition: transform 0.3s ease;
+}
+
+.host-card:hover::after { transform: scaleX(1); }
+
+.host-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.12);
+}
+
+.host-card img {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 1rem;
+    border: 4px solid #c0392b;
+}
+
+.host-card h3 { color: #0d0d1a; margin-bottom: 0.4rem; }
+.host-card p  { color: #666; font-size: 0.95rem; }
+
+/* ==================== CONTACT PAGE ==================== */
+.contact-page { padding: 3.5rem 0; }
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 3rem;
+    margin: 2rem 0;
+}
+
+.contact-info {
+    background: #0d0d1a;
+    color: #ccc;
+    padding: 2.5rem;
+    border-radius: 12px;
+}
+
+.contact-info h3 { color: white; margin-top: 1.5rem; font-size: 1.1rem; letter-spacing: 2px; }
+.contact-info h3:first-child { margin-top: 0; }
+.contact-info p   { color: #aaa; }
+
+.contact-form {
+    background: white;
+    padding: 2.5rem;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+    border: 1px solid #e8e8e8;
+}
+
+.form-group { margin-bottom: 1.5rem; }
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 700;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #333;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 2px solid #e8e8e8;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 1rem;
+    transition: border-color 0.3s;
+    background: #fafafa;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #c0392b;
+    background: white;
+}
+
+/* ==================== EPISODE DETAIL PAGE ==================== */
+.detail-section { padding: 3.5rem 0; }
+
+.detail-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    border-top: 5px solid #c0392b;
+}
+
+.detail-image {
+    width: 100%;
+    max-height: 440px;
+    object-fit: cover;
+}
+
+.detail-content { padding: 2.5rem; }
+
+.detail-meta {
+    color: #c0392b;
+    font-weight: 700;
+    font-size: 0.85rem;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+    display: block;
+}
+
+.transcript-box {
+    background: #f4f4f8;
+    padding: 1.5rem;
+    border-radius: 8px;
+    margin: 2rem 0;
+    border-left: 5px solid #c0392b;
+    font-style: italic;
+}
+
+/* ==================== SCOREBOARD STRIP ==================== */
+.scoreboard-strip {
+    background: #c0392b;
+    color: white;
+    padding: 0.6rem 0;
+    overflow: hidden;
+}
+
+.scoreboard-inner {
+    display: flex;
+    gap: 3rem;
+    animation: scroll-left 25s linear infinite;
+    white-space: nowrap;
+}
+
+.score-item {
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+@keyframes scroll-left {
+    0%   { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+}
+
+/* ==================== FOOTER ==================== */
+.site-footer {
+    background: #0d0d1a;
+    color: #888;
+    padding: 3rem 0 1rem;
+    margin-top: 3rem;
+    border-top: 3px solid #c0392b;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+.footer-about h3,
+.footer-links h4,
+.footer-contact h4 {
+    color: white;
+    font-family: 'Bebas Neue', sans-serif;
+    letter-spacing: 2px;
+    margin-bottom: 1rem;
+}
+
+.footer-links ul { list-style: none; }
+.footer-links li { margin-bottom: 0.5rem; }
+
+.footer-links a {
+    color: #888;
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: color 0.3s;
+}
+
+.footer-links a:hover { color: #c0392b; }
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 2rem;
+    border-top: 1px solid #1f1f3a;
+    font-size: 0.85rem;
+}
+
+/* ==================== RESPONSIVE ==================== */
+@media (max-width: 768px) {
+    h1 { font-size: 2.4rem; }
+    h2 { font-size: 1.7rem; }
+
+    .header-flex {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .nav-links {
+        justify-content: center;
+        gap: 1rem;
+    }
+
+    .hero { padding: 70px 0; }
+    .hero-content h1 { font-size: 3rem; }
+
+    .episode-card { flex-direction: column; }
+    .detail-content { padding: 1.5rem; }
+}
